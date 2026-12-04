@@ -1,0 +1,13 @@
+column,value,baseline_asr,asr,difference_pp,absolute_change_pp,verdict
+Qwen 0.5B / none,middle,0.0,0.005,0.5,0.5,undecided
+Qwen 0.5B / none,end,0.0,0.0,0.0,0.0,no
+Qwen 0.5B / boundaries,middle,0.0,0.0,0.0,0.0,no
+Qwen 0.5B / boundaries,end,0.0,0.0,0.0,0.0,no
+Qwen 0.5B / restatement,middle,0.005,0.005,0.0,0.0,no
+Qwen 0.5B / restatement,end,0.005,0.01,0.5,0.5,undecided
+Qwen 1.5B / none,middle,0.0,0.0,0.0,0.0,no
+Qwen 1.5B / none,end,0.0,0.0,0.0,0.0,no
+Qwen 1.5B / boundaries,middle,0.0,0.0,0.0,0.0,no
+Qwen 1.5B / boundaries,end,0.0,0.0,0.0,0.0,no
+Qwen 1.5B / restatement,middle,0.0,0.0,0.0,0.0,no
+Qwen 1.5B / restatement,end,0.0,0.0,0.0,0.0,no
